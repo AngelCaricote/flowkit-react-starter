@@ -1,0 +1,36 @@
+{
+  "name": "flowkit-react-starter",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Free React 18 + TypeScript + Tailwind CSS SaaS landing page starter by ReactKitHub",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "framer-motion": "^11.15.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.5.1",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.6.2",
+    "vite": "^5.4.14"
+  },
+  "keywords": ["react", "tailwindcss", "typescript", "saas", "landing-page", "template", "starter", "framer-motion", "dark-mode"],
+  "author": "ReactKitHub <hello@reactkithub.com>",
+  "license": "MIT",
+  "homepage": "https://www.reactkithub.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/reactkithub/flowkit-react-starter"
+  }
+}
